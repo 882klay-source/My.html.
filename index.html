@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DFH HUB | CUSTOMS EDITION</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #020203;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        /* Continuous Rainbow Spectrum Aura Wrapper Frame */
+        .rainbow-hub-container {
+            position: relative;
+            background: #09090b;
+            border: 2px solid transparent;
+            border-image: linear-gradient(to bottom right, #ff0055, #00ffcc, #9900ff, #ffcc00, #ff0055) 1;
+            animation: spectrumShift 8s linear infinite;
+        }
+        @keyframes spectrumShift {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+        
+        /* HTML5 Bubble Matrix Physics Layer */
+        #bubbleMatrixCanvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.25;
+        }
+
+        /* Fierce Neon Text Glow Parameters */
+        .neon-customs-text {
+            color: #fff;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.8), 
+                         0 0 15px #ff0055, 
+                         0 0 30px #ff0055;
+        }
+
+        /* Aggressive Slash Striker Layer */
+        .slash-strike-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+        .slash-strike-wrapper::after {
+            content: "";
+            position: absolute;
+            left: -5%;
+            top: 50%;
+            width: 110%;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, #00ffcc, #ff0055, transparent);
+            transform: rotate(-7deg);
+            box-shadow: 0 0 12px #ff0055;
+            pointer-events: none;
+        }
+
+        /* Absolute Replication of image_15.png / image_16.png Container Cards */
+        .xeno-rebuilt-card {
+            background: #121214;
+            border: 1px solid #1c1c21;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .xeno-rebuilt-card:hover {
+            background: #16161a;
+            border-color: #272731;
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased select-none flex items-center justify-center min-h-screen py-4 px-2">
+
+    <!-- DEVICE CONTAINER VIEWPORT PLATFORM FRAME WITH RAINBOW RIMS -->
+    <div id="hubCanvasContainer" class="rainbow-hub-container w-full max-w-md min-h-[880px] flex flex-col justify-between overflow-hidden shadow-2xl pb-6">
+        
+        <!-- BUBBLE ENGINE OVERLAYS -->
+        <canvas id="bubbleMatrixCanvas"></canvas>
+
+        <!-- XENO REPLICA TOP NAVIGATION HEADER -->
+        <header class="w-full px-6 pt-6 pb-3 flex justify-between items-center z-10 relative bg-black/40 backdrop-blur-md border-b border-white/[0.02]">
+            <div class="flex items-center space-x-2">
+                <div class="w-2.5 h-2.5 rounded-full bg-emerald-500 shadow-[0_0_8px_#10b981]"></div>
+                <span class="text-xs font-mono font-bold tracking-widest text-zinc-400 uppercase">SYS // SECURE</span>
+            </div>
+            
+            <div class="flex items-center space-x-3 text-zinc-400 text-sm">
+                <i class="fa-solid fa-wifi text-xs text-emerald-400"></i>
+                <span class="font-mono text-xs text-zinc-500">v1.3.55</span>
+                <i class="fa-solid fa-bars text-base cursor-pointer hover:text-white transition-colors"></i>
+            </div>
+        </header>
+
+        <!-- CONTENT SCROLL VIEWPORT -->
+        <main class="flex-1 overflow-y-auto no-scrollbar px-6 py-4 space-y-6 z-10 relative">
+            
+            <!-- CENTRAL BRAND HERO DISPLAY BLOCK (Replicating Hero Space in image_16.png) -->
+            <div class="text-center pt-4 pb-2 flex flex-col items-center">
+                <!-- NEON SLASH BRAND MARKER -->
+                <div class="slash-strike-wrapper mb-2">
+                    <h1 class="text-4xl font-black tracking-tighter uppercase neon-customs-text font-sans italic">
+                        DFH Customs
+                    </h1>
+                </div>
+                <p class="text-zinc-400 text-xs font-medium tracking-normal mt-2">Experience the next generation of asset control</p>
+            </div>
+
+            <!-- CORE TARGET COMPONENT VALUE MATRIX: 1,000,000 VALUE DISPLAY -->
+            <div class="xeno-rebuilt-card rounded-2xl p-5 space-y-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="text-zinc-400 text-base">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <span class="text-sm font-bold text-white tracking-tight">Premium Package Bundle</span>
+                    </div>
+                    <span class="text-[10px] font-mono font-bold text-cyan-400 bg-cyan-950/40 px-2 py-0.5 rounded border border-cyan-900/30">Allocation Node</span>
+                </div>
+
+                <div class="py-2">
+                    <h3 class="text-5xl font-black tracking-tighter text-white font-mono text-center">1,000,000</h3>
+                    <p class="text-[9px] uppercase font-mono tracking-widest text-zinc-500 text-center mt-1.5">// Primary Unit Transfer Value</p>
+                </div>
+
+                <div class="bg-black/50 border border-white/[0.03] rounded-xl p-3.5 space-y-1.5 text-left">
+                    <h4 class="text-[11px] font-bold uppercase text-zinc-400 tracking-wide">Deployment Advantages</h4>
+                    <p class="text-[11.5px] text-zinc-500 leading-relaxed">
+                        Securing this pack grants instant structural resources directly into your directory. Bypasses standard verification checkpoints natively.
+                    </p>
+                </div>
+
+                <div class="flex items-center justify-between pt-1">
+                    <div>
+                        <span class="text-[8px] font-mono text-zinc-500 block uppercase">Fixed Valuation</span>
+                        <span class="text-base font-bold text-white font-mono">$5.00</span>
+                    </div>
+                    <a href="https://cash.app/$grabba6745" target="_blank" class="bg-white text-black font-extrabold text-[11px] px-4 py-2.5 rounded-xl transition-all hover:bg-zinc-200 active:scale-95 shadow-md uppercase tracking-wider">
+                        Secure Item
+                    </a>
+                </div>
+            </div>
+
+            <!-- PRIVILEGE BOX STACK GRID (Replicating exact sub-cards from image_16.png) -->
+            <div class="space-y-3">
+                <span class="text-[10px] font-mono font-bold text-zinc-500 uppercase tracking-widest block text-left">Clearance Configurations</span>
+                
+                <div class="grid grid-cols-1 gap-3">
+                    <!-- Known Clearance Container -->
+                    <div class="xeno-rebuilt-card rounded-xl p-4 flex items-center justify-between text-left">
+                        <div class="space-y-1 pr-4">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-circle-check text-xs text-amber-500"></i>
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wide">Known Rank Pack</h4>
+                            </div>
+                            <p class="text-[11.5px] text-zinc-400 leading-normal">
+                                Authenticate your framework sequence so <span class="text-amber-400 font-semibold">you get to be known</span> instantly within database pipelines.
+                            </p>
+                        </div>
+                        <a href="https://cash.app/$Rjones006" target="_blank" class="bg-zinc-800/80 hover:bg-zinc-800 border border-white/5 text-white font-bold text-[10px] px-3 py-2 rounded-lg shrink-0 uppercase tracking-wider transition-colors">
+                            $1.00
+                        </a>
+                    </div>
+
+                    <!-- Trusted Clearance Container -->
+                    <div class="xeno-rebuilt-card rounded-xl p-4 flex items-center justify-between text-left">
+                        <div class="space-y-1 pr-4">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-shield-halved text-xs text-emerald-500"></i>
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wide">Trusted Rank Pack</h4>
+                            </div>
+                            <p class="text-[11.5px] text-zinc-400 leading-normal">
+                                Upgrade security handshakes entirely to confirm <span class="text-emerald-400 font-semibold">you are trusted</span> explicitly inside system hosts.
+                            </p>
+                        </div>
+                        <a href="https://cash.app/$grabba6745" target="_blank" class="bg-zinc-800/80 hover:bg-zinc-800 border border-white/5 text-white font-bold text-[10px] px-3 py-2 rounded-lg shrink-0 uppercase tracking-wider transition-colors">
+                            $2.00
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SYSTEM UPDATES TIMELINE CONTAINER (Replicating layout from image_15.png) -->
+            <div class="xeno-rebuilt-card rounded-2xl p-4 space-y-3 text-left">
+                <div class="flex items-center justify-between border-b border-white/[0.04] pb-2.5">
+                    <div class="flex items-center space-x-2 text-white">
+                        <i class="fa-solid fa-wand-magic-sparkles text-xs text-zinc-400"></i>
+                        <span class="text-xs font-bold uppercase tracking-wide">Latest Updates</span>
+                    </div>
+                    <span class="text-[9px] font-mono text-zinc-600">HUB-V1</span>
+                </div>
+
+                <div class="space-y-2">
+                    <div class="bg-black/40 border border-white/[0.02] p-3 rounded-xl text-xs text-zinc-400 leading-normal">
+                        Added automated secure delivery configurations for multi-instance frameworks.
+                    </div>
+                    <div class="bg-black/40 border border-white/[0.02] p-3 rounded-xl text-xs text-zinc-400 leading-normal">
+                        Optimized database network architecture routing handshake to build v1.3.55.
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- ANCHOR LINK FOOTER TERMINAL -->
+        <footer class="w-full px-6 pt-2 z-10 relative">
+            <a href="https://discord.gg/PWdDxWkZA" target="_blank" class="w-full bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold text-xs py-3 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.99]">
+                <i class="fa-brands fa-discord text-sm"></i> Connect to Official Discord Server
+            </a>
+            <div class="text-[8.5px] font-mono text-center text-zinc-600 uppercase tracking-widest mt-4">
+                &copy; 2026 DFH CUSTOMS // ENGINE HUB MATRIX
+            </div>
+        </footer>
+    </div>
+
+    <!-- FLOATING BUBBLE CANVAS REALTIME SIMULATOR PHYSICS ENGINE -->
+    <script>
+        const canvasElement = document.getElementById("bubbleMatrixCanvas");
+        const canvasContext = canvasElement.getContext("2d");
+        let activeBubblesCount = 35;
+        let bubbleTrackingArray = [];
+
+        function setCanvasDimensions() {
+            canvasElement.width = canvasElement.parentElement.offsetWidth;
+            canvasElement.height = canvasElement.parentElement.offsetHeight;
+        }
+        window.addEventListener('resize', setCanvasDimensions);
+        setCanvasDimensions();
+
+        // Populate baseline floating node elements parameters
+        for (let idx = 0; idx < activeBubblesCount; idx++) {
+            bubbleTrackingArray.push({
+                xPos: Math.random() * canvasElement.width,
+                yPos: canvasElement.height + (Math.random() * 100),
+                radius: Math.random() * 4 + 1.5,
+                upwardVelocity: Math.random() * 1.2 + 0.4,
+                opacityScalar: Math.random() * 0.4 + 0.1
+            });
+        }
+
+        function runBubbleRenderPipeline() {
+            canvasContext.clearRect(0, 0, canvasElement.width, canvasElement.height);
+            
+            for (let i = 0; i < bubbleTrackingArray.length; i++) {
+                let currentBubble = bubbleTrackingArray[i];
+                
+                canvasContext.beginPath();
+                canvasContext.arc(currentBubble.xPos, currentBubble.yPos, currentBubble.radius, 0, Math.PI * 2);
+                canvasContext.fillStyle = `rgba(255, 0, 85, ${currentBubble.opacityScalar})`;
+                canvasContext.fill();
+                
+                // Track micro edge glow around primary bubbles
+                canvasContext.beginPath();
+                canvasContext.arc(currentBubble.xPos, currentBubble.yPos, currentBubble.radius + 1, 0, Math.PI * 2);
+                canvasContext.strokeStyle = `rgba(0, 255, 204, ${currentBubble.opacityScalar * 0.5})`;
+                canvasContext.lineWidth = 0.5;
+                canvasContext.stroke();
+
+                // Move bubble coordinates up
+                currentBubble.yPos -= currentBubble.upwardVelocity;
+                
+                // If bubble structural limits exit top, reset to baseline matrix
+                if (currentBubble.yPos < -20) {
+                    currentBubble.xPos = Math.random() * canvasElement.width;
+                    currentBubble.yPos = canvasElement.height + 20;
+                    currentBubble.upwardVelocity = Math.random() * 1.2 + 0.4;
+                }
+            }
+            requestAnimationFrame(runBubbleRenderPipeline);
+        }
+
+        // Fire initialization systems
+        runBubbleRenderPipeline();
+    </script>
+</body>
+</html>
